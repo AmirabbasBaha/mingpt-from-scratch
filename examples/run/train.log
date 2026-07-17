@@ -1,0 +1,34 @@
+04:10:19 [INFO] Starting training: steps=800, output_dir=examples/run
+04:10:20 [INFO] Corpus: 164303 chars, vocab_size=25, 147872 train / 16431 val tokens
+04:10:20 [INFO] step     0/800  train_loss=3.9390 (ppl=51.37)  val_loss=3.5526 (ppl=34.90)
+04:11:06 [INFO] step   100/800  train_loss=1.9577 (ppl=7.08)  val_loss=1.9284 (ppl=6.88)
+04:11:51 [INFO] step   200/800  train_loss=1.5837 (ppl=4.87)  val_loss=1.5889 (ppl=4.90)
+04:12:39 [INFO] step   300/800  train_loss=1.1787 (ppl=3.25)  val_loss=1.1565 (ppl=3.18)
+04:13:24 [INFO] step   400/800  train_loss=0.6572 (ppl=1.93)  val_loss=0.6708 (ppl=1.96)
+04:14:10 [INFO] Saved checkpoint: examples/run/checkpoint_step500.npz
+04:14:11 [INFO] step   500/800  train_loss=0.4316 (ppl=1.54)  val_loss=0.4406 (ppl=1.55)
+04:14:57 [INFO] step   600/800  train_loss=0.3573 (ppl=1.43)  val_loss=0.3572 (ppl=1.43)
+04:15:25 [INFO] Starting training: steps=1500, output_dir=examples/run
+04:15:25 [INFO] Corpus: 164303 chars, vocab_size=25, 147872 train / 16431 val tokens
+04:15:25 [INFO] Resuming from examples/run/checkpoint_step500.npz
+04:15:25 [INFO] Restored Adam optimizer state exactly
+04:15:26 [INFO] step   500/1500  train_loss=0.4448 (ppl=1.56)  val_loss=0.4436 (ppl=1.56)
+04:16:13 [INFO] step   600/1500  train_loss=0.3541 (ppl=1.42)  val_loss=0.3439 (ppl=1.41)
+04:16:57 [INFO] step   700/1500  train_loss=0.3147 (ppl=1.37)  val_loss=0.3265 (ppl=1.39)
+04:17:41 [INFO] step   800/1500  train_loss=0.2971 (ppl=1.35)  val_loss=0.3108 (ppl=1.36)
+04:18:25 [INFO] step   900/1500  train_loss=0.2824 (ppl=1.33)  val_loss=0.2883 (ppl=1.33)
+04:19:10 [INFO] Saved checkpoint: examples/run/checkpoint_step1000.npz
+04:19:11 [INFO] step  1000/1500  train_loss=0.2873 (ppl=1.33)  val_loss=0.2863 (ppl=1.33)
+04:19:56 [INFO] step  1100/1500  train_loss=0.2761 (ppl=1.32)  val_loss=0.2765 (ppl=1.32)
+04:20:31 [INFO] Starting training: steps=1500, output_dir=examples/run
+04:20:31 [INFO] Corpus: 164303 chars, vocab_size=25, 147872 train / 16431 val tokens
+04:20:31 [INFO] Resuming from examples/run/checkpoint_step1000.npz
+04:20:31 [INFO] Restored Adam optimizer state exactly
+04:20:32 [INFO] step  1000/1500  train_loss=0.2888 (ppl=1.33)  val_loss=0.2853 (ppl=1.33)
+04:21:17 [INFO] step  1100/1500  train_loss=0.2666 (ppl=1.31)  val_loss=0.2636 (ppl=1.30)
+04:22:02 [INFO] step  1200/1500  train_loss=0.2744 (ppl=1.32)  val_loss=0.2702 (ppl=1.31)
+04:22:47 [INFO] step  1300/1500  train_loss=0.2717 (ppl=1.31)  val_loss=0.2776 (ppl=1.32)
+04:23:32 [INFO] step  1400/1500  train_loss=0.2613 (ppl=1.30)  val_loss=0.2678 (ppl=1.31)
+04:24:16 [INFO] step  1499/1500  train_loss=0.2634 (ppl=1.30)  val_loss=0.2748 (ppl=1.32)
+04:24:16 [INFO] Saved checkpoint: examples/run/checkpoint_step1500.npz
+04:24:16 [INFO] Training complete. Final checkpoint: examples/run/latest.npz

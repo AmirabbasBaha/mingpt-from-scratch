@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mingpt"
+version = "0.1.0"
+description = "A from-scratch (NumPy-only) Transformer/GPT implementation."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=1.21.0",
+    "matplotlib>=3.5.0",
+    "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0.0"]
+
+[project.scripts]
+mingpt = "mingpt.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
